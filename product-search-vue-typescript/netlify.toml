@@ -1,0 +1,4 @@
+[build]
+base = "product-search-vue-typescript"
+publish = "dist"
+command = "npm run build"
