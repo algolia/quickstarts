@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="preconnect" href="https://%VITE_ALGOLIA_APPLICATION_ID%-dsn.algolia.net" crossorigin />
+    <link rel="dns-prefetch" href="https://%VITE_ALGOLIA_APPLICATION_ID%-dsn.algolia.net" />
+    <title>product-search-typescript</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-banner">
+        <p class="app-banner-description">
+          Follow the
+          <a
+            href="https://www.algolia.com/doc/guides/get-started/quickstart"
+            rel="noreferrer"
+            target="_blank"
+            >Algolia quickstart</a
+          >
+          and start building in minutes.
+        </p>
+      </header>
+
+      <div class="search-header">
+        <div id="searchbox"></div>
+        <div id="powered-by"></div>
+      </div>
+
+      <div class="search-body">
+        <div class="filter-panel">
+          <div class="filter-panel-section">
+            <div class="filter-panel-section-title">Product type</div>
+            <div id="product-type"></div>
+          </div>
+        </div>
+
+        <div class="search-results">
+          <div id="hits"></div>
+          <div id="pagination"></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
