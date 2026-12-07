@@ -1,6 +1,7 @@
 import { liteClient as algoliasearch } from "algoliasearch/lite";
-import type { Hit } from "instantsearch.js";
 import {
+  type ChatComponentContext,
+  type Hit,
   Chat,
   ChatTrigger,
   Configure,
@@ -54,13 +55,11 @@ const shoppingAssistantPrompts = [
 ];
 
 function ShoppingAssistantWelcome({
-  sendMessage,
-  status,
+  context: { sendMessage, status },
 }: {
-  sendMessage?: (params: { text: string }) => void;
-  status?: string;
+  context: ChatComponentContext;
 }) {
-  const disabled = status !== undefined && status !== "ready";
+  const disabled = status !== "ready";
 
   return (
     <div className="ais-ChatGreeting">
