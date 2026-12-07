@@ -14,7 +14,6 @@
   "dependencies": {
     "algoliasearch": "^5.65.1",
     "instantsearch.css": "^8.25.1",
-    "instantsearch.js": "^5.0.0-beta.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-instantsearch": "^8.0.0-beta.1"
