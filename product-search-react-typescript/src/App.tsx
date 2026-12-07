@@ -1,6 +1,6 @@
 import { liteClient as algoliasearch } from "algoliasearch/lite";
-import type { Hit } from "instantsearch.js";
 import {
+  type Hit,
   Configure,
   Highlight,
   Hits,
