@@ -1,0 +1,4 @@
+[build]
+base = "product-search-javascript"
+publish = "dist"
+command = "npm run build"
